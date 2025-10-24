@@ -1,0 +1,12 @@
+table: sale
+doc_no: "SL-0008"
+doc_date: "2025-10-23 08:00"
+pharmacy: "Аптека №1 (Химки)"
+pharmacist: "Иванова Анна Петровна"
+items:
+  - medicament: "Ибупрофен 200 мг"
+    qty: 12
+  - medicament: "Парацетамол 500 мг"
+    qty: 20
+  - medicament: "Ацикловир мазь 5 г"
+    qty: 5

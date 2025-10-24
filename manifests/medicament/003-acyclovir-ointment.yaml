@@ -1,0 +1,12 @@
+table: medicament
+name: "Ацикловир мазь 10 г"
+dosage_form: "мазь"
+active_substance: "Ацикловир"
+dosage_amount: 5
+dosage_uom: "г"
+min_age: 3
+state_reg_date: "2018-05-20"
+state_reg_number: "RU-ACV-OINT-5"
+indication: "Инфекции кожи, вызванные вирусом Herpes simplex типов 1 и 2, включая герпес губ."
+purposes:
+  - "противовирусное"

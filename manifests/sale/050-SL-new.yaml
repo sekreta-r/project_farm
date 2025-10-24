@@ -1,0 +1,9 @@
+# manifests/sale/050-SL-new.yaml
+table: sale
+doc_no: "SL-0007"
+doc_date: "2025-10-23 20:00"
+pharmacy: "Аптека №1 (Химки)"
+pharmacist: "Иванова Анна Петровна"
+items:
+  - medicament: "Ибупрофен 100 мг"
+    qty: 5

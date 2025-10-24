@@ -1,0 +1,14 @@
+# manifests/purchase/030-PR-new.yaml
+table: purchase
+doc_no: "PR-0006"
+doc_date: "2025-10-23 19:30"
+pharmacy: "Аптека №1 (Химки)"
+pharmacist: "Иванова Анна Петровна"
+supplier: "ООО МедСнаб"
+items:
+  - medicament: "Ибупрофен 100 мг"
+    qty: 50
+    cost: 80.00
+  - medicament: "Парацетамол 1000 мг"
+    qty: 100
+    cost: 70.00
